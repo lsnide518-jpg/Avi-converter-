@@ -25,7 +25,6 @@ jobs:
         with:
           gradle-version: '8.10.2'
 
-      - uses: android-actions/setup-android@v3
 
       - name: Extract source
         run: unzip -q DigitalPlayerConverter-v0.1-source.zip -d source
