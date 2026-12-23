@@ -30,7 +30,7 @@ jobs:
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-35' 'build-tools;35.0.0' 'ndk;28.2.13676358'
       
       - name: Extract source
-        run: unzip -q DigitalPlayerConverter-v2 0-source.zip -d source
+        run: unzip -q DigitalPlayerConverter-v2.0-source.zip -d source
 
       - name: Compile FFmpeg
         run: |
